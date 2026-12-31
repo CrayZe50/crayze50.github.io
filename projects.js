@@ -17,7 +17,7 @@ const projects = [
 // image: a still picture. clip: a YouTube link, or an .mp4 or .webm file, that plays when the picture is pressed.
 const components = [
   {name:'Poly Defenders', about:'A tower defense where players must defend against waves of Floobys using polygonal constructs.', image:'shots/polydefenders.webp', clip:'https://youtu.be/TXb6RJa5WIQ'},
-  {name:'BOMBS AWAY', about:'An arcade bomber roguelite where players must clear boards, blow up crates and enemies, collect upgrades, and survive to reach the next round.', image:'shots/bombgrid.webp', clip:'https://youtu.be/nW4qJqo7nu8'},
+  {name:'BOMBS AWAY', about:'An arcade bomber roguelite where players must clear boards, blow up crates and enemies, collect upgrades, and survive to reach the next round.', image:'shots/bombsaway.webp', clip:'https://youtu.be/nW4qJqo7nu8'},
   {name:'Draw a Masterpiece', about:'A painting tycoon where players trace and color each canvas by hand, earn a score for accuracy, and turn their masterpieces into a growing art empire.', image:'', clip:''}
 ];
 
